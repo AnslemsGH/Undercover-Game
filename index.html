@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Undercover</title>
+        <script src="script.js" defer></script>
+        <link rel="stylesheet" href="styles.css">
+    </head>
+    <body>
+        <h1>UNDERCOVER</h1>
+        <nav>
+            <ul>
+                <li>Home</li>
+                <li><a href=#>How to Play?</a></li>
+                <li>Help</li>
+            </ul>
+        </nav>
+
+        <!-- rules to display upon clicking the nav button -->
+        <div id="rules">
+            <h2>How to Play</h2>
+            <ol>
+                <li>Each player enters their name one by one.</li>
+                <li>One random player will be the undercover and will get no word.</li>
+                <li>All other players get the same secret word.</li>
+                <li>Players take turns asking each other questions to guess who the undercover is.</li>
+                <li>The undercover wins if they remain undiscovered until the end!</li>
+            </ol>
+            <button id="closerules">Close</button>
+        </div>
+
+        
+        <div id="box">
+            
+            <!-- first screen to display for players to put count -->
+            <div id="screen1">
+                <div>No. of Players</div>
+                    <div id="counter">
+                    <button id="subtract">-</button>
+                    <div id="displaycount">0</div>
+                    <button id="add">+</button>
+                </div>
+                <div id="error"></div>
+                <button id="start">Start</button>
+            </div>
+
+            <!-- second screen to display for players to add their name -->
+            <div id="screen2">
+                Player <span id="number"></span>:
+                <input type="text" id="playername" placeholder="Your name">
+                <div id="error2"></div>
+                <button id="ok">Ok</button>
+            </div>
+
+            <!-- third screen to display the secret word -->
+            <div id="screen3">
+                Your Secret Word is
+                <h2 id="secret"></h2>
+                <button id="done">Ok</button>
+                <button id="restart">Restart Game</button>
+            </div>
+        </div>
+    </body>
+</html>
